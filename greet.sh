@@ -1,5 +1,8 @@
 #!/bin/bash
 
-echo -n "Please provide your name -> "
+echo -n "What's your name? "
 read name
+until [ -n "$name" ]; do
+	read -p "Please provide your name -> " name
+done
 echo "Welcome to the LINUX Research Lab, $name!"
