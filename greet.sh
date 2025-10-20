@@ -5,4 +5,5 @@ read name
 until [ -n "$name" ]; do
 	read -p "Please provide your name -> " name
 done
-echo "Welcome to the LINUX Research Lab, $name!"
+set -- $name
+echo "Welcome to the LINUX Research Lab, $*!"
