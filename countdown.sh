@@ -12,3 +12,7 @@ if [ "$number" -le 0 ]; then
 	exit 0
 fi
 
+while [ "$number" -gt 0 ]; do
+	echo "$number"
+	number=$((number-1))
+done
