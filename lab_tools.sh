@@ -8,4 +8,8 @@ show_user() {
 	echo "$USER $HOSTNAME"
 }
 
-show_user
+main() {
+	show_date
+	show_user
+}
+main
