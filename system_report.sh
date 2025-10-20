@@ -8,6 +8,7 @@ show_disk() {
 	df
 }
 
+while [ 1 = 1 ]; do
 echo "Choose one of the following: (1/2/3) "
 echo "	1) Show system uptime"
 echo "	2) Show disk usage"
@@ -22,6 +23,8 @@ case $choice in
 		show_disk
 		;;
 	3)
+		echo "System report closed."
 		exit 0
 		;;
 esac
+done
