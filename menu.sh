@@ -1,5 +1,5 @@
 #!/bin/bash
-
+while [ 1 = 1 ]; do
 echo "Choose one of the following options: (1/2/3/4):"
 echo "	1) Show current date"
 echo "	2) Show current directory"
@@ -18,6 +18,8 @@ case $choice in
 		who
 		;;
 	4)
+		echo "Exiting menu..."
 		exit
 		;;
 esac
+done
