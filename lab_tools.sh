@@ -4,4 +4,8 @@ show_date() {
 	date
 }
 
-show_date
+show_user() {
+	echo "$USER $HOSTNAME"
+}
+
+show_user
