@@ -2,7 +2,7 @@
 
 echo -n "Type 'yes': "
 read answer
-until [ "$answer" = yes ]; do
+until [[ "$answer" = yes || "$answer" = YES || "$answer" = Yes ]]; do
 	echo -n "Type 'yes': "
 	read answer
 done
