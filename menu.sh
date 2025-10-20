@@ -7,3 +7,17 @@ echo "	3) Show logged-in users"
 echo "	4) Exit"
 read choice
 
+case $choice in
+	1)
+		date
+		;;
+	2)
+		pwd
+		;;
+	3)
+		who
+		;;
+	4)
+		exit
+		;;
+esac
